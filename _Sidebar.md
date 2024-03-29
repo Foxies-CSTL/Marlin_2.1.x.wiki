@@ -34,7 +34,7 @@
   - [7.1. Screenshot of Marlin's menus](7.TIPS#711-menus)
   - [7.2. Delta Printer](7.TIPS#72-delta-printer)
   - [7.3. TIPS Hardware](7.TIPS#73-hardware)
-    - [7.3.1 Stepper Driver](TIPS#731-stepper-drivers)
+    - [7.3.1 Stepper Driver](7.TIPS#731-stepper-drivers)
     - [7.3.2 Update and flash your printer](7.TIPS#732-update-and-flash)
     - [7.3.3 Reset TFT screen (BTT TFT screen)](7.TIPS#733-reset-tft-screen)
     - [7.3.4 Wiring of RaspBerry](7.TIPS#734-raspBerry)
